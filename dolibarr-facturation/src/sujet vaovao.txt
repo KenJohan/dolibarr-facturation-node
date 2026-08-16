@@ -1,0 +1,41 @@
+sujet vaovao 
+
+
+
+1
+
+prix ttc ambony indrindra no aseho 
+avec taxe 
+
+
+2
+afaka misafidy ilay olona 
+
+am ilay prix unitaire 
+misy remise a mettre avec input 
+remise par percent 
+
+
+
+
+
+paiement a 100 % foana 
+
+
+date reglement fa tsy dans + de date 
+
+
+3 ----- 
+
+remise reglement 
+
+a mettre dans sqlite la remise 
+
+
+
+------------------montant facture original  ---- montant facture payee ----- montant facture payee ------ montant restant 
+mois -------------
+
+
+date facture misy an'le reglement tafiditra ilay reglement 
+izany hoe ampidirina ary ilay reglement ao anaty baseSqlite 

@@ -1,0 +1,48 @@
+
+une nouvelle page pour payer 
+
+paiement generer paiement recurente 
+
+
+tsia facture 
+
+payer recurente 1000 
+
+intervalle paiement 10 
+
+date de debut 
+
+aloha 5 fois ohatra 
+
+mety fona raha mihoatra ilay paiement 
+
+reste a payer 
+
+
+
+
+TANJONA AFAKA DEMAIN DONC 
+page qui va tout payer touts les factures impayées
+
+
+et aussi une page qui liste les factures  1 heures 
+
+
+une page qui permet aussi de supprimer les factures d'une date et supprimer les paiements apres cette date  1:30 h 
+
+
+SANS CHAT SAUF TENA FANINA BE
+
+
+ohatran'ny omaly ihany , fa ahoana indray ny cas raha selectionniable ilay facture mandeha ohatran'ilay omaly fa raha izany anefa anie dia hoe mandoha izao le olona izao de
+
+
+
+andao eh andao eh hanantona ny Tompo soa 
+
+mizotra
+
+
+hoe arak2 nombre de fois nampidirana
+
+date_limite 
